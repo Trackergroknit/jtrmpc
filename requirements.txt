@@ -1,0 +1,5 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+nicegui>=2.0,<3.0
+alpaca-py>=0.38
+python-dotenv>=1.0
+tzdata>=2025.1
